@@ -17,7 +17,7 @@ jobs:
     steps:
       # App トークンで PR を作ると ci.yaml が起動する。
       # GITHUB_TOKEN 製の PR では CI が発火せず、auto-merge が必須チェック待ちで止まる
-      - uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349 # v2
+      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         id: token
         with:
           app-id: ${{ secrets.APP_ID }}
